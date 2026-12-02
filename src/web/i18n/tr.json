@@ -727,7 +727,7 @@
   "demo.reset": "Sıfırla",
   "demo.resetLabel": "Demo verisini sıfırla",
   "demo.locked": "Demoda kullanılamaz. Bu kısım Coinio'nun kendi sunucunda çalışmasını ister.",
-  "auth.brand.headline": "Bütün abonelikler, tek ve sakin bir sayfada.",
+  "auth.brand.headline": "Unuttuğun abonelik kalmasın.",
   "auth.brand.lede": "Sırada ne yenileniyor, hangi para biriminde olursa olsun gör. Verin kendi sunucunda kalır.",
   "auth.brand.footer": "Açık kaynak · Kendi sunucunda · İzleme yok",
   "auth.preview.title": "Sıradakiler",

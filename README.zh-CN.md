@@ -53,7 +53,7 @@ Coinio 把所有周期性付款放在同一个页面：流媒体、云存储、�
 ## 功能
 
 - **真实的计费周期。** 每周、每月或每年，每隔 N 个周期，自动扣款或手动支付。可以把一笔付款标记为已付款、跳过某个周期或暂停订阅，历史记录都会保留。
-- **内置 161 个服务。** 输入“spot”，Spotify 的图标、分类和计费周期就会自动填好。其他网站则使用它自己的图标。
+- **内置 162 个服务。** 输入“spot”，Spotify 的图标、分类和计费周期就会自动填好。其他网站则使用它自己的图标。
 - **日历与提醒。** 提前数月查看付款日。提醒、汇总，以及试用期、预算和价格提醒，可通过电子邮件、Telegram、Discord、Slack、ntfy、Gotify、Pushover、Webhook 或 Apprise 发送，模板可自行编辑。
 - **任意币种。** 每个订阅保留自己的币种，合计金额按每日汇率换算。
 - **历史与报表。** 按分类查看过去 12 个月付了多少，以及未来 12 个月预计支出。
@@ -97,7 +97,7 @@ docker compose up -d
 | Unraid | 模板 [`deploy/unraid/coinio.xml`](deploy/unraid/coinio.xml) · [指南](https://docs.getcoinio.me/docs/installation/unraid) |
 | CasaOS | Compose 文件 [`deploy/casaos/docker-compose.yml`](deploy/casaos/docker-compose.yml) · [指南](https://docs.getcoinio.me/docs/installation/casaos) |
 | Portainer | 应用模板 [`deploy/portainer/template.json`](deploy/portainer/template.json) · [指南](https://docs.getcoinio.me/docs/installation/portainer) |
-| Dokploy | 基于本仓库的 Compose 服务，`./docker-compose.yml` · [指南](https://docs.getcoinio.me/docs/installation/dokploy) |
+| Dokploy | 内置模板列表中的 **Coinio**，或基于本仓库的 Compose 服务，`./docker-compose.yml` · [指南](https://docs.getcoinio.me/docs/installation/dokploy) |
 
 详情请见 [deploy/README.md](deploy/README.md) 和[安装文档](https://docs.getcoinio.me/docs/installation)。
 

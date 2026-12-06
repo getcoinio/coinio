@@ -53,7 +53,7 @@ Coinio は、定期的な支払いをすべて1つのページにまとめます
 ## 機能
 
 - **本物の請求サイクル。** 毎週、毎月、毎年、N サイクルごと。自動で引き落とされるものも、手動で払うものも扱えます。支払いを支払い済みにする、1期分をスキップする、サブスクを一時停止する。履歴は残ります。
-- **161のサービスを内蔵。** 「spot」と入力すれば、Spotify のロゴ、カテゴリ、請求サイクルが自動で入ります。それ以外のサイトは、そのサイト自身のアイコンを使います。
+- **162のサービスを内蔵。** 「spot」と入力すれば、Spotify のロゴ、カテゴリ、請求サイクルが自動で入ります。それ以外のサイトは、そのサイト自身のアイコンを使います。
 - **カレンダーとリマインダー。** 数か月先まで支払い日を確認できます。リマインダー、ダイジェスト、無料トライアル・予算・価格のアラートを、メール、Telegram、Discord、Slack、ntfy、Gotify、Pushover、Webhook、Apprise で通知。テンプレートは編集できます。
 - **どの通貨でも。** サブスクごとに自分の通貨を保持し、合計は毎日の為替レートで換算します。
 - **履歴とレポート。** 過去12か月に支払った額と、今後12か月の見込みを、カテゴリ別に確認できます。
@@ -97,7 +97,7 @@ docker compose up -d
 | Unraid | テンプレート [`deploy/unraid/coinio.xml`](deploy/unraid/coinio.xml) · [ガイド](https://docs.getcoinio.me/docs/installation/unraid) |
 | CasaOS | Compose ファイル [`deploy/casaos/docker-compose.yml`](deploy/casaos/docker-compose.yml) · [ガイド](https://docs.getcoinio.me/docs/installation/casaos) |
 | Portainer | アプリテンプレート [`deploy/portainer/template.json`](deploy/portainer/template.json) · [ガイド](https://docs.getcoinio.me/docs/installation/portainer) |
-| Dokploy | このリポジトリの Compose サービス、`./docker-compose.yml` · [ガイド](https://docs.getcoinio.me/docs/installation/dokploy) |
+| Dokploy | 組み込みテンプレート一覧の **Coinio**、またはこのリポジトリの Compose サービス、`./docker-compose.yml` · [ガイド](https://docs.getcoinio.me/docs/installation/dokploy) |
 
 詳しくは [deploy/README.md](deploy/README.md) と[インストールのドキュメント](https://docs.getcoinio.me/docs/installation)をご覧ください。
 

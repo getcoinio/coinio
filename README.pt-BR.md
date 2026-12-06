@@ -53,7 +53,7 @@ O Coinio reúne todos os pagamentos recorrentes numa página só: streaming, arm
 ## Recursos
 
 - **Ciclos de cobrança de verdade.** Semanal, mensal ou anual, a cada N ciclos, cobrado automaticamente ou pago na mão. Marque um pagamento como pago, pule um período ou pause uma assinatura; o histórico fica.
-- **161 serviços prontos.** Digite "spot" e o Spotify aparece com logo, categoria e ciclo. Qualquer outro site ganha o próprio ícone.
+- **162 serviços prontos.** Digite "spot" e o Spotify aparece com logo, categoria e ciclo. Qualquer outro site ganha o próprio ícone.
 - **Calendário e lembretes.** Dias de pagamento com meses de antecedência. Lembretes, resumos e alertas de teste grátis, orçamento e preço por e-mail, Telegram, Discord, Slack, ntfy, Gotify, Pushover, webhooks ou Apprise, com modelos editáveis.
 - **Qualquer moeda.** Cada assinatura mantém a própria moeda; os totais são convertidos com as cotações diárias.
 - **Histórico e relatórios.** O que você pagou nos últimos 12 meses e o que esperar nos próximos 12, por categoria.
@@ -97,7 +97,7 @@ docker compose up -d
 | Unraid | Template [`deploy/unraid/coinio.xml`](deploy/unraid/coinio.xml) · [guia](https://docs.getcoinio.me/docs/installation/unraid) |
 | CasaOS | Arquivo Compose [`deploy/casaos/docker-compose.yml`](deploy/casaos/docker-compose.yml) · [guia](https://docs.getcoinio.me/docs/installation/casaos) |
 | Portainer | Template de app [`deploy/portainer/template.json`](deploy/portainer/template.json) · [guia](https://docs.getcoinio.me/docs/installation/portainer) |
-| Dokploy | Serviço Compose a partir deste repositório, `./docker-compose.yml` · [guia](https://docs.getcoinio.me/docs/installation/dokploy) |
+| Dokploy | **Coinio** na lista de templates integrada, ou serviço Compose a partir deste repositório, `./docker-compose.yml` · [guia](https://docs.getcoinio.me/docs/installation/dokploy) |
 
 Veja [deploy/README.md](deploy/README.md) e a [documentação de instalação](https://docs.getcoinio.me/docs/installation) para mais detalhes.
 

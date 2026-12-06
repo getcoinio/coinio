@@ -53,7 +53,7 @@ Coinio düzenli ödediğin her şeyi tek sayfada toplar: dizi platformu, bulut d
 ## Özellikler
 
 - **Gerçek ödeme dönemleri.** Haftalık, aylık, yıllık ya da her N dönemde bir; otomatik çekilen ya da elle ödenen. Ödemeyi ödendi diye işaretle, bir dönemi atla ya da aboneliği duraklat; geçmiş silinmez.
-- **161 hazır servis.** "spot" yazınca Spotify logosu, kategorisi ve dönemiyle gelir. Listede olmayan sitenin kendi ikonu bulunur.
+- **162 hazır servis.** "spot" yazınca Spotify logosu, kategorisi ve dönemiyle gelir. Listede olmayan sitenin kendi ikonu bulunur.
 - **Takvim ve hatırlatma.** Ödeme günlerini aylar öncesinden görürsün. Hatırlatmalar, özetler ve deneme, bütçe, fiyat uyarıları e-posta, Telegram, Discord, Slack, ntfy, Gotify, Pushover, webhook ya da Apprise ile gelir; mesaj şablonlarını sen düzenlersin.
 - **Her para birimi.** Her abonelik kendi para biriminde kalır, toplamlar günlük kurla çevrilir.
 - **Geçmiş ve raporlar.** Son 12 ayda ne ödediğin, önümüzdeki 12 ayda ne bekleyeceğin, kategoriye göre.
@@ -99,7 +99,7 @@ docker compose up -d
 | Unraid | Şablon [`deploy/unraid/coinio.xml`](deploy/unraid/coinio.xml) · [rehber](https://docs.getcoinio.me/docs/installation/unraid) |
 | CasaOS | Compose dosyası [`deploy/casaos/docker-compose.yml`](deploy/casaos/docker-compose.yml) · [rehber](https://docs.getcoinio.me/docs/installation/casaos) |
 | Portainer | Uygulama şablonu [`deploy/portainer/template.json`](deploy/portainer/template.json) · [rehber](https://docs.getcoinio.me/docs/installation/portainer) |
-| Dokploy | Bu depodan Compose servisi, `./docker-compose.yml` · [rehber](https://docs.getcoinio.me/docs/installation/dokploy) |
+| Dokploy | Hazır şablon listesinde **Coinio** ya da bu depodan Compose servisi, `./docker-compose.yml` · [rehber](https://docs.getcoinio.me/docs/installation/dokploy) |
 
 Ayrıntılar [deploy/README.md](deploy/README.md) dosyasında ve [kurulum belgelerinde](https://docs.getcoinio.me/docs/installation). Belgeler İngilizce.
 

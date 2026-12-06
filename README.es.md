@@ -53,7 +53,7 @@ Coinio reúne cada pago recurrente en una sola página: streaming, almacenamient
 ## Características
 
 - **Ciclos de cobro reales.** Semanal, mensual o anual, cada N ciclos, con cobro automático o pago manual. Marca un pago como pagado, salta un periodo o pausa una suscripción; el historial se conserva.
-- **161 servicios incluidos.** Escribe «spot» y Spotify se rellena con su logo, su categoría y su periodicidad. Cualquier otra web recibe su propio icono.
+- **162 servicios incluidos.** Escribe «spot» y Spotify se rellena con su logo, su categoría y su periodicidad. Cualquier otra web recibe su propio icono.
 - **Calendario y recordatorios.** Los días de pago con meses de antelación. Recordatorios, resúmenes y avisos de prueba gratuita, presupuesto y precio por correo, Telegram, Discord, Slack, ntfy, Gotify, Pushover, webhooks o Apprise, con plantillas editables.
 - **Cualquier moneda.** Cada suscripción conserva su propia moneda; los totales se convierten con tipos de cambio diarios.
 - **Historial e informes.** Lo que has pagado en los últimos 12 meses y lo que te espera en los próximos 12, por categoría.
@@ -97,7 +97,7 @@ docker compose up -d
 | Unraid | Plantilla [`deploy/unraid/coinio.xml`](deploy/unraid/coinio.xml) · [guía](https://docs.getcoinio.me/docs/installation/unraid) |
 | CasaOS | Archivo Compose [`deploy/casaos/docker-compose.yml`](deploy/casaos/docker-compose.yml) · [guía](https://docs.getcoinio.me/docs/installation/casaos) |
 | Portainer | Plantilla de aplicación [`deploy/portainer/template.json`](deploy/portainer/template.json) · [guía](https://docs.getcoinio.me/docs/installation/portainer) |
-| Dokploy | Servicio Compose desde este repositorio, `./docker-compose.yml` · [guía](https://docs.getcoinio.me/docs/installation/dokploy) |
+| Dokploy | **Coinio** en la lista de plantillas integrada, o servicio Compose desde este repositorio, `./docker-compose.yml` · [guía](https://docs.getcoinio.me/docs/installation/dokploy) |
 
 Consulta [deploy/README.md](deploy/README.md) y la [documentación de instalación](https://docs.getcoinio.me/docs/installation) para más detalles.
 

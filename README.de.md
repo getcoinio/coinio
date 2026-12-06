@@ -53,7 +53,7 @@ Coinio sammelt jede wiederkehrende Zahlung auf einer Seite: Streaming, Cloud-Spe
 ## Funktionen
 
 - **Echte Abrechnungszeiträume.** Wöchentlich, monatlich oder jährlich, alle N Zeiträume, automatisch abgebucht oder von Hand bezahlt. Markieren Sie eine Zahlung als bezahlt, überspringen Sie einen Zeitraum oder pausieren Sie ein Abo; der Verlauf bleibt erhalten.
-- **161 Dienste eingebaut.** Tippen Sie „spot“, und Spotify wird mit Logo, Kategorie und Abrechnungszeitraum ausgefüllt. Jede andere Website bekommt ihr eigenes Icon.
+- **162 Dienste eingebaut.** Tippen Sie „spot“, und Spotify wird mit Logo, Kategorie und Abrechnungszeitraum ausgefüllt. Jede andere Website bekommt ihr eigenes Icon.
 - **Kalender und Erinnerungen.** Zahltage Monate im Voraus. Erinnerungen, Zusammenfassungen sowie Warnungen zu Testphasen, Budget und Preisen per E-Mail, Telegram, Discord, Slack, ntfy, Gotify, Pushover, Webhooks oder Apprise, mit bearbeitbaren Vorlagen.
 - **Jede Währung.** Jedes Abo behält seine eigene Währung; die Summen werden mit tagesaktuellen Wechselkursen umgerechnet.
 - **Verlauf und Berichte.** Was Sie in den letzten 12 Monaten gezahlt haben und was in den nächsten 12 zu erwarten ist, nach Kategorie.
@@ -97,7 +97,7 @@ docker compose up -d
 | Unraid | Vorlage [`deploy/unraid/coinio.xml`](deploy/unraid/coinio.xml) · [Anleitung](https://docs.getcoinio.me/docs/installation/unraid) |
 | CasaOS | Compose-Datei [`deploy/casaos/docker-compose.yml`](deploy/casaos/docker-compose.yml) · [Anleitung](https://docs.getcoinio.me/docs/installation/casaos) |
 | Portainer | App-Vorlage [`deploy/portainer/template.json`](deploy/portainer/template.json) · [Anleitung](https://docs.getcoinio.me/docs/installation/portainer) |
-| Dokploy | Compose-Service aus diesem Repository, `./docker-compose.yml` · [Anleitung](https://docs.getcoinio.me/docs/installation/dokploy) |
+| Dokploy | **Coinio** in der eingebauten Template-Liste oder Compose-Service aus diesem Repository, `./docker-compose.yml` · [Anleitung](https://docs.getcoinio.me/docs/installation/dokploy) |
 
 Details finden Sie in [deploy/README.md](deploy/README.md) und in der [Installationsdokumentation](https://docs.getcoinio.me/docs/installation).
 

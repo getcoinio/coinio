@@ -53,7 +53,7 @@ Coinio réunit chaque paiement récurrent sur une seule page : streaming, stocka
 ## Fonctionnalités
 
 - **De vrais cycles de facturation.** Hebdomadaire, mensuel ou annuel, tous les N cycles, prélevé automatiquement ou payé à la main. Marquez un paiement comme payé, sautez une période ou mettez un abonnement en pause ; l’historique est conservé.
-- **161 services intégrés.** Tapez « spot » et Spotify se remplit avec son logo, sa catégorie et sa fréquence de paiement. Tout autre site obtient sa propre icône.
+- **162 services intégrés.** Tapez « spot » et Spotify se remplit avec son logo, sa catégorie et sa fréquence de paiement. Tout autre site obtient sa propre icône.
 - **Calendrier et rappels.** Les jours de paiement des mois à l’avance. Rappels, résumés et alertes d’essai, de budget et de prix par e-mail, Telegram, Discord, Slack, ntfy, Gotify, Pushover, webhooks ou Apprise, avec des modèles modifiables.
 - **Toutes les devises.** Chaque abonnement garde sa propre devise ; les totaux sont convertis avec les taux de change du jour.
 - **Historique et rapports.** Ce que vous avez payé ces 12 derniers mois et ce qui vous attend dans les 12 prochains, par catégorie.
@@ -97,7 +97,7 @@ docker compose up -d
 | Unraid | Modèle [`deploy/unraid/coinio.xml`](deploy/unraid/coinio.xml) · [guide](https://docs.getcoinio.me/docs/installation/unraid) |
 | CasaOS | Fichier Compose [`deploy/casaos/docker-compose.yml`](deploy/casaos/docker-compose.yml) · [guide](https://docs.getcoinio.me/docs/installation/casaos) |
 | Portainer | Modèle d’application [`deploy/portainer/template.json`](deploy/portainer/template.json) · [guide](https://docs.getcoinio.me/docs/installation/portainer) |
-| Dokploy | Service Compose depuis ce dépôt, `./docker-compose.yml` · [guide](https://docs.getcoinio.me/docs/installation/dokploy) |
+| Dokploy | **Coinio** dans la liste de modèles intégrée, ou service Compose depuis ce dépôt, `./docker-compose.yml` · [guide](https://docs.getcoinio.me/docs/installation/dokploy) |
 
 Voir [deploy/README.md](deploy/README.md) et la [documentation d’installation](https://docs.getcoinio.me/docs/installation) pour les détails.
 

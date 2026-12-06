@@ -34,6 +34,9 @@ afterEach(() => {
 
 describe('Calendar', () => {
   it('clicking a day shows its payments in the side panel', async () => {
+    // Keep "today" out of the shown month so the panel opens on the first payment day.
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-11-15T12:00:00Z'));
     const calls = mockApi({
       'GET /api/subscriptions': [sub({ nextDue: '2026-12-22', autoPay: false }), sub({ id: 2, name: 'Claude', nextDue: '2026-12-05', anchorDay: 5 })],
       'GET /api/settings': settings,
